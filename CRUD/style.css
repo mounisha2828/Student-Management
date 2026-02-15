@@ -1,0 +1,135 @@
+/* Animated Purple Gradient Background */
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    font-style: italic;
+    background: linear-gradient(-45deg, #e0c3fc, #d6b3ff, #b983ff, #8a2be2);
+    background-size: 400% 400%;
+    animation: gradientBG 10s ease infinite;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+@keyframes gradientBG {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+.container {
+    width: 95%;
+    max-width: 1000px;
+    text-align: center;
+}
+
+h1 {
+    color: #4b0082;
+    text-shadow: 3px 3px 15px rgba(75, 0, 130, 0.5);
+}
+
+/* 3D Card Effect */
+.card, .table-card {
+    background: linear-gradient(145deg, #f3e8ff, #d6b3ff);
+    padding: 25px;
+    border-radius: 25px;
+    box-shadow:
+        12px 12px 25px rgba(75, 0, 130, 0.3),
+        -8px -8px 20px rgba(255, 255, 255, 0.6);
+    margin-bottom: 30px;
+    transition: 0.3s ease;
+}
+
+.card:hover, .table-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Inputs */
+.input-group input {
+    padding: 12px;
+    margin: 10px;
+    border-radius: 12px;
+    border: none;
+    outline: none;
+    background: #f8f0ff;
+    box-shadow: inset 4px 4px 8px rgba(75,0,130,0.2);
+}
+
+/* Button */
+.btn {
+    padding: 12px 25px;
+    border-radius: 15px;
+    border: none;
+    cursor: pointer;
+    font-weight: bold;
+    color: white;
+    background: linear-gradient(45deg, #9d4edd, #5a189a);
+    box-shadow: 0 6px 20px rgba(90, 24, 154, 0.5);
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/* Table */
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+th {
+    background: #5a189a;
+    color: white;
+    padding: 15px;
+    border-radius: 12px;
+}
+
+td {
+    padding: 12px;
+    background: #f8f0ff;
+}
+
+tr:hover td {
+    background: #e0c3fc;
+}
+
+/* Action Buttons */
+.action-btn {
+    padding: 6px 12px;
+    margin: 3px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+    color: white;
+}
+
+.edit {
+    background: #9d4edd;
+}
+
+.delete {
+    background: #c9184a;
+}
+
+/* Grade Badge */
+.grade {
+    padding: 5px 10px;
+    border-radius: 20px;
+    color: white;
+    font-weight: bold;
+}
+
+.grade-A { background: #6a0dad; }
+.grade-B { background: #9d4edd; }
+.grade-C { background: #c77dff; }
+
+   
+    
+
+
+   
+   
+
+
